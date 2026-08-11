@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/app-icon.png" alt="Premier Cricket GO app icon" width="160">
+  <img src="docs/media/premier-cricket-go-icon.webp" alt="Premier Cricket GO icon featuring a stylized cricketer" width="180">
 </p>
 
 <h1 align="center">Premier Cricket GO — Engineering Case Study</h1>
